@@ -8,4 +8,6 @@ GitHub Pages serves this repository from the root of the default branch (`main`)
 
 `global-threat-signal/` and `intdex/` are separate repositories. They are linked from this site and are not part of this repo.
 
+`auton/` is part of this repository. It publishes the Auton on IntelStack article series at <https://georgiakali.github.io/auton/>. Future articles are static pages at `auton/<slug>/index.html`. Copy `auton/_template.html` to start a new article, then add the entry between `<!-- ARTICLES_LIST_START -->` and `<!-- ARTICLES_LIST_END -->` in `auton/index.html`.
+
 Profile URLs still to add are marked with `TODO` comments in `index.html`: Zenodo, OSF, Figshare, SSRN, arXiv, and Academia.edu.

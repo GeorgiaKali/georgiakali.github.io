@@ -102,6 +102,17 @@ h2 {
   color: var(--muted);
 }
 
+.kicker a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.kicker a:hover {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 0.16em;
+}
+
 .mark {
   display: inline-block;
   width: 1.5rem;
@@ -129,6 +140,33 @@ h1 {
   font-size: clamp(1.25rem, 2.4vw, 1.5rem);
   line-height: 1.45;
   text-wrap: pretty;
+}
+
+.byline {
+  margin: 1rem 0 0;
+  color: var(--muted);
+  font-size: 0.98rem;
+}
+
+.series-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1.25rem;
+  margin: 0 0 clamp(2rem, 5vw, 3rem);
+}
+
+.series-nav a {
+  display: inline-block;
+  min-height: 44px;
+  padding-block: 0.55rem;
+  color: inherit;
+  font-weight: 600;
+  text-underline-offset: 0.16em;
+}
+
+.series-nav a[aria-current="page"] {
+  color: var(--muted);
+  text-decoration: none;
 }
 
 main:focus {
@@ -229,6 +267,64 @@ h2 {
   font-weight: 600;
 }
 
+.prose {
+  max-width: 40rem;
+}
+
+.prose p,
+.prose ul,
+.prose ol {
+  margin: 0 0 1.1rem;
+}
+
+.prose a {
+  color: inherit;
+  text-underline-offset: 0.16em;
+}
+
+.prose h2 {
+  margin-top: 0;
+}
+
+.refs,
+.articles {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid var(--line);
+}
+
+.refs li,
+.articles li {
+  padding: 0.85rem 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.refs a,
+.articles a {
+  display: inline-block;
+  min-height: 44px;
+  padding-block: 0.35rem;
+  color: inherit;
+  font-weight: 600;
+  text-underline-offset: 0.16em;
+}
+
+.refs .host,
+.articles .meta,
+.empty {
+  display: block;
+  margin: 0.15rem 0 0;
+  color: var(--muted);
+  font-size: 0.95rem;
+  overflow-wrap: anywhere;
+}
+
+.articles .summary {
+  margin: 0.35rem 0 0;
+  max-width: 40rem;
+}
+
 a:hover {
   color: var(--accent);
 }
@@ -290,6 +386,10 @@ footer p {
   margin: 0;
 }
 
+footer p + p {
+  margin-top: 0.45rem;
+}
+
 @media (prefers-contrast: more) {
   :root {
     --line: currentColor;
@@ -300,7 +400,11 @@ footer p {
   .profiles a,
   .mast,
   footer,
-  .related {
+  .related,
+  .refs,
+  .refs li,
+  .articles,
+  .articles li {
     border-color: currentColor;
   }
 }
@@ -339,7 +443,9 @@ footer p {
   }
 
   .site,
-  .profiles a {
+  .profiles a,
+  .refs li,
+  .articles li {
     break-inside: avoid;
   }
 }
