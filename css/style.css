@@ -271,10 +271,22 @@ h2 {
   max-width: 40rem;
 }
 
+.prose .hero {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0 0 1.75rem;
+  border: 1px solid var(--line);
+}
+
 .prose p,
 .prose ul,
 .prose ol {
   margin: 0 0 1.1rem;
+}
+
+.prose li + li {
+  margin-top: 0.45rem;
 }
 
 .prose a {
@@ -283,6 +295,10 @@ h2 {
 }
 
 .prose h2 {
+  margin-top: 2rem;
+}
+
+.prose .hero + h2 {
   margin-top: 0;
 }
 

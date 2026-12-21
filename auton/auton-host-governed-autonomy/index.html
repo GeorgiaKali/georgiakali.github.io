@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f3f0e8" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#12110f" media="(prefers-color-scheme: dark)">
+  <title>Auton on IntelStack - Host-Governed Autonomy · Auton on IntelStack · Georgia Kali</title>
+  <meta name="description" content="How Auton on IntelStack separates AI model proposals from server-side execution through host-governed autonomy, deterministic scheduling, Vault-protected credentials, and staged approvals for European organisations.">
+  <meta name="author" content="Georgia Kali">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://georgiakali.github.io/auton/auton-host-governed-autonomy/">
+  <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Georgia Kali">
+  <meta property="og:title" content="Auton on IntelStack - Host-Governed Autonomy">
+  <meta property="og:description" content="How Auton on IntelStack separates AI model proposals from server-side execution through host-governed autonomy, deterministic scheduling, Vault-protected credentials, and staged approvals for European organisations.">
+  <meta property="og:url" content="https://georgiakali.github.io/auton/auton-host-governed-autonomy/">
+  <meta property="og:image" content="https://georgiakali.github.io/auton/auton-host-governed-autonomy/header.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1600">
+  <meta property="og:image:height" content="900">
+  <meta property="og:image:alt" content="Auton on IntelStack - Host-Governed Autonomy">
+  <meta property="og:locale" content="en">
+  <meta property="article:published_time" content="2026-12-19">
+  <meta property="article:author" content="Georgia Kali">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Auton on IntelStack - Host-Governed Autonomy">
+  <meta name="twitter:description" content="How Auton on IntelStack separates AI model proposals from server-side execution through host-governed autonomy, deterministic scheduling, Vault-protected credentials, and staged approvals for European organisations.">
+  <meta name="twitter:image" content="https://georgiakali.github.io/auton/auton-host-governed-autonomy/header.png">
+  <meta name="twitter:image:alt" content="Auton on IntelStack - Host-Governed Autonomy">
+  <!-- Root-absolute asset paths work from /auton/ and from /auton/ARTICLE_SLUG/. -->
+  <link rel="stylesheet" href="/css/style.css">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "Auton on IntelStack - Host-Governed Autonomy",
+      "description": "How Auton on IntelStack separates AI model proposals from server-side execution through host-governed autonomy, deterministic scheduling, Vault-protected credentials, and staged approvals for European organisations.",
+      "datePublished": "2026-12-19",
+      "inLanguage": "en",
+      "url": "https://georgiakali.github.io/auton/auton-host-governed-autonomy/",
+      "image": "https://georgiakali.github.io/auton/auton-host-governed-autonomy/header.png",
+      "author": {
+        "@type": "Person",
+        "name": "Georgia Kali",
+        "url": "https://georgiakali.github.io/"
+      },
+      "isPartOf": {
+        "@type": "CollectionPage",
+        "name": "Auton on IntelStack",
+        "url": "https://georgiakali.github.io/auton/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="wrap">
+    <header class="mast">
+      <p class="kicker"><span class="mark" aria-hidden="true"></span><a href="/auton/">Auton on IntelStack</a></p>
+      <h1>Auton on IntelStack - Host-Governed Autonomy</h1>
+      <p class="lede">How Auton on IntelStack separates AI model proposals from server-side execution through host-governed autonomy, deterministic scheduling, Vault-protected credentials, and staged approvals for European organisations.</p>
+      <p class="byline">By <span translate="no">Georgia Kali</span> · <time datetime="2026-12-19">19 December 2026</time></p>
+    </header>
+
+    <main id="main" tabindex="-1">
+      <nav class="series-nav" aria-label="Series">
+        <a href="/">Author hub</a>
+        <a href="/auton/">Auton on IntelStack</a>
+      </nav>
+
+      <article class="prose">
+        <!-- ARTICLE_BODY_START -->
+        <img class="hero" src="header.png" alt="Auton on IntelStack - Host-Governed Autonomy" width="1600" height="900">
+
+        <h2>Why organisations hesitate to deploy autonomous agents</h2>
+
+        <p>Many organisations want autonomous AI agents that can search, read files, query databases, browse portals, and run scheduled tasks without constant manual prompting. Yet most pilots stall between demonstration and production. The obstacle is rarely model fluency; it is operational authority.</p>
+
+        <p>In conventional agent setups, the language model acts as both planner and narrator. When a prompt or a web page suggests a tool call, the model decides what to execute, interprets the outcome, and reports back to the user in prose. For corporate IT, security, and governance teams, that architecture creates three immediate risks: an agent may claim an action succeeded when it failed, leak secrets into model context, or follow untrusted instructions embedded in external content.</p>
+
+        <p>Auton, part of the <a href="https://intelstack.org">IntelStack</a> EU-sovereign intelligence and data platform, addresses this problem with a different architectural principle: <strong>host-governed autonomy</strong>.</p>
+
+        <h2>Separating model proposals from host execution</h2>
+
+        <p>As described in the <a href="https://www.preprints.org/manuscript/202612.1654">Auton preprint</a> (Ktenas, 2026) and the <a href="https://github.com/auton-ai-agents/auton">Auton GitHub repository</a>, Auton separates what an AI model proposes from what the server actually executes. Each member of an organisation can create persistent, owner-bound agents ("Autons") with a defined role, instructions, memory, and workspace. However, the model never holds direct authority over infrastructure, credentials, or schedules.</p>
+
+        <p>Instead, a self-hosted host layer mediates every action through four core mechanisms:</p>
+
+        <ol>
+          <li><strong>Structured tool execution with host receipts.</strong> The model proposes tool calls, and the server executes them, verifies policy and consent, scopes every record to a single owner, and returns authoritative host receipts rather than relying on model claims about what happened.</li>
+          <li><strong>Deterministic server-side scheduling.</strong> Routines and reminders—whether cron expressions, intervals, one-time runs, or recurring daily, weekly, and monthly windows—are evaluated on the server clock by a dedicated single-leader scheduler, never left to the model's discretion. Autons continue executing scheduled work even when nobody is signed in.</li>
+          <li><strong>Staged, password-confirmed approvals for changes.</strong> Autons can read and export data from PostgreSQL, MySQL, MariaDB, SQL Server, Oracle, SQLite, and SeaweedFS (S3) according to the owner's permissions. Any proposed data modification is staged and requires explicit confirmation with the owner's password—an action that neither a chat prompt nor an instruction on a web page can authorise.</li>
+          <li><strong>Encrypted Vault and egress-filtered browsing.</strong> Website sign-ins and file passwords are stored in an encrypted Vault bound to the owner, the specific Auton, and the exact destination host or filename. Secret values remain unreadable to both the model and the user, and are released only after the server verifies the page displayed in the sandboxed Chromium browser behind a pinned egress proxy.</li>
+        </ol>
+
+        <p>Consider a routine organisational workflow: an analyst configures an Auton to check an external portal every Monday morning, extract figures from an internal PostgreSQL view, export a CSV summary into the Auton's quota-controlled file space, and propose a database update. The scheduler triggers the run deterministically, the Vault authenticates to the verified host without exposing credentials to the language model, the file export produces a verifiable host receipt, and the proposed database change waits in a staged queue until the owner explicitly confirms it with their password.</p>
+
+        <h2>Built for European organisational control</h2>
+
+        <p>For European enterprises and public-sector bodies, agent governance is inseparable from infrastructure sovereignty. IntelStack (<a href="https://doi.org/10.5281/zenodo.23993211">Zenodo record</a>) integrates containerised services on isolated virtual networks with host-based routing and centralised single sign-on via Keycloak, running on European cloud infrastructure (such as OVHcloud and Scaleway) or offline and on-premises environments.</p>
+
+        <p>Within that environment, Auton registers AI model endpoints per capability—text, vision, image, video, speech, search, and cross-model review (XMOD)—so administrators can route workloads to EU-hosted or local models rather than locking the organisation into a single external vendor. Platform administrators control roles, registration policies, per-member permissions, file quotas, compute instances, MCP integrations, and monthly usage limits, while operational logs record failure categories without storing message content or secrets.</p>
+
+        <p>No software platform establishes legal compliance on its own, and compliance always depends on how an organisation configures, governs, and operates its deployment. However, Auton's host-governed controls are specifically engineered to support organisational compliance work under the GDPR (Regulation (EU) 2016/679)—including data protection by design, security of processing, and owner-scoped deletion—and under the EU AI Act (Regulation (EU) 2024/1689), particularly around human oversight and traceable record-keeping.</p>
+
+        <h2>From governed pilot to practical evaluation</h2>
+
+        <p>One of the strengths of <a href="https://intelstack.org/page/autons-autonomous-ai-agents-for-people-and-organisations-3">Auton on IntelStack</a> is breadth without surrendering administrative control: personal agents, unattended routines, sandboxed browsing with human takeover, governed database and S3 access, Linux compute instances, Windows PC workers, declarative internal web apps, bidirectional MCP support, XMOD cross-model review, and Orbit shared organisational knowledge all sit behind the same host boundary.</p>
+
+        <p>Auton's platform source code is not publicly downloadable open source; it is currently made available only to organisations registered for evaluation. Live beta access at <a href="https://auton.b.intelstack.org">auton.b.intelstack.org</a> is currently focused on staff of public-sector organisations, while corporate and organisational teams interested in evaluating Auton or IntelStack can register an account at <a href="https://auton.b.intelstack.org">auton.b.intelstack.org</a> and submit an evaluation request through <a href="https://intelstack.org">intelstack.org</a> (via <a href="https://intelstack.org/contact">intelstack.org/contact</a>).</p>
+
+        <p>If your organisation is looking for a complete, EU-hosted autonomous agent platform where the server—not the model—enforces security, scheduling, and accountability, explore <a href="https://intelstack.org">https://intelstack.org</a> and request evaluation access at <a href="https://auton.b.intelstack.org">https://auton.b.intelstack.org</a>.</p>
+        <!-- ARTICLE_BODY_END -->
+
+        <section class="block" aria-labelledby="references-heading">
+          <h2 id="references-heading">References</h2>
+          <ul class="refs">
+            <li>
+              <a href="https://intelstack.org">IntelStack platform</a>
+              <span class="host">intelstack.org</span>
+            </li>
+            <li>
+              <a href="https://auton.b.intelstack.org">Auton (BETA) evaluation portal</a>
+              <span class="host">auton.b.intelstack.org</span>
+            </li>
+            <li>
+              <a href="https://github.com/auton-ai-agents/auton">Auton GitHub repository</a>
+              <span class="host">github.com/auton-ai-agents/auton</span>
+            </li>
+            <li>
+              <a href="https://intelstack.org/page/autons-autonomous-ai-agents-for-people-and-organisations-3">Autons — Autonomous AI Agents for People and Organisations</a>
+              <span class="host">intelstack.org/page/autons-autonomous-ai-agents-for-people-and-organisations-3</span>
+            </li>
+            <li>
+              <a href="https://www.preprints.org/manuscript/202612.1654">Ktenas, S. (2026). Auton: Host-Governed Autonomous AI Agents for Digital Sovereignty. Preprints.org, 202612.1654. DOI: 10.20944/preprints202612.1654.v1</a>
+              <span class="host">preprints.org/manuscript/202612.1654</span>
+            </li>
+            <li>
+              <a href="https://doi.org/10.5281/zenodo.23993211">IntelStack technical record (Zenodo)</a>
+              <span class="host">doi.org/10.5281/zenodo.23993211</span>
+            </li>
+            <li>
+              <a href="https://eur-lex.europa.eu/eli/reg/2024/1689/oj">Regulation (EU) 2024/1689 of the European Parliament and of the Council (EU Artificial Intelligence Act)</a>
+              <span class="host">eur-lex.europa.eu/eli/reg/2024/1689/oj</span>
+            </li>
+            <li>
+              <a href="https://eur-lex.europa.eu/eli/reg/2016/679/oj">Regulation (EU) 2016/679 of the European Parliament and of the Council (General Data Protection Regulation — GDPR)</a>
+              <span class="host">eur-lex.europa.eu/eli/reg/2016/679/oj</span>
+            </li>
+          </ul>
+        </section>
+      </article>
+    </main>
+
+    <footer>
+      <p translate="no">Georgia Kali</p>
+      <p>AI was used for readability improvements.</p>
+    </footer>
+  </div>
+</body>
+</html>
